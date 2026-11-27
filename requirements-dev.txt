@@ -1,0 +1,3 @@
+# Only needed for local verification, not for build.py or the hosted static site.
+beautifulsoup4>=4.12,<5
+tinycss2>=1.2,<2

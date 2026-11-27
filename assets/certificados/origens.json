@@ -1,0 +1,95 @@
+{
+  "sourcePage": "https://www.arsopi.pt/pt/qualidade/certificados/",
+  "documents": [
+    {
+      "file": "apcer_2015.jpg",
+      "source": "https://www.arsopi.pt/fotos/editor2/apcer_2015.jpg",
+      "bytes": 125860,
+      "width": 1147,
+      "height": 810,
+      "sha256": "33777e36193a64ec127b9cad0e81a63b148d3523633b74cd06ec5ac365d7fc1b",
+      "downloadedAt": "2026-11-27T15:13:44.241623+00:00"
+    },
+    {
+      "file": "iqnet_2015.jpg",
+      "source": "https://www.arsopi.pt/fotos/editor2/iqnet_2015.jpg",
+      "bytes": 102538,
+      "width": 573,
+      "height": 809,
+      "sha256": "aafc02fd3e47cebf0c69901f78aba03f4971de7564835411f8e73cea44a38e94",
+      "downloadedAt": "2026-11-27T15:13:44.222800+00:00"
+    },
+    {
+      "file": "pressure_equipment_directive_97_23_ec.jpg",
+      "source": "https://www.arsopi.pt/fotos/editor2/pressure_equipment_directive_97_23_ec.jpg",
+      "bytes": 83329,
+      "width": 588,
+      "height": 828,
+      "sha256": "b8860863cfe69980d9ae080466432b9b134d9b7a10cd4f29987e546e88889d18",
+      "downloadedAt": "2026-11-27T15:13:44.051955+00:00"
+    },
+    {
+      "file": "pressure_equipment_directive_97_23_ec_annexi_section_42.jpg",
+      "source": "https://www.arsopi.pt/fotos/editor2/pressure_equipment_directive_97_23_ec_annexi_section_42.jpg",
+      "bytes": 88692,
+      "width": 591,
+      "height": 832,
+      "sha256": "53ff3189a044d0dce835495388a00f4934c2c8c01005d05a6ff5e250d6ca7cee",
+      "downloadedAt": "2026-11-27T15:13:44.051456+00:00"
+    },
+    {
+      "file": "en_iso_3834-2_2013.jpg",
+      "source": "https://www.arsopi.pt/fotos/editor2/en_iso_3834-2_2013.jpg",
+      "bytes": 62230,
+      "width": 586,
+      "height": 828,
+      "sha256": "0d5adead0b01b36da15f63f1cd5ea06be02be2e9a1a33a4aa2cc080445330e1b",
+      "downloadedAt": "2026-11-27T15:13:44.048310+00:00"
+    },
+    {
+      "file": "asme_u_2016.jpg",
+      "source": "https://www.arsopi.pt/fotos/editor2/asme_u_2016.jpg",
+      "bytes": 315220,
+      "width": 1870,
+      "height": 2420,
+      "sha256": "e43e3f1ca4efe7a454c8a2c18350393bb03a5e05d29f643de3176366849c51e2",
+      "downloadedAt": "2026-11-27T15:13:46.100486+00:00"
+    },
+    {
+      "file": "asme_u2_2016.jpg",
+      "source": "https://www.arsopi.pt/fotos/editor2/asme_u2_2016.jpg",
+      "bytes": 307849,
+      "width": 1870,
+      "height": 2420,
+      "sha256": "b18a4936ccc506c698b8732bd0d9afdca28d9612fef6f4c44323b75c722581d4",
+      "downloadedAt": "2026-11-27T15:13:46.079112+00:00"
+    },
+    {
+      "file": "asme_s_2016.jpg",
+      "source": "https://www.arsopi.pt/fotos/editor2/asme_s_2016.jpg",
+      "bytes": 305804,
+      "width": 1870,
+      "height": 2420,
+      "sha256": "03921a6ecc7d6548bbdac940d005d09f35ffc7c33e7b826f9bbe2ea8c473f3dc",
+      "downloadedAt": "2026-11-27T15:13:46.083066+00:00"
+    },
+    {
+      "file": "asme_nb_2019.jpg",
+      "source": "https://www.arsopi.pt/fotos/editor2/asme_nb_2019.jpg",
+      "bytes": 476114,
+      "width": 1700,
+      "height": 2200,
+      "sha256": "8d1ba820f12a06b689c898e63285ac236eb5bc8bcc6b82edc9c15f63f66c761d",
+      "downloadedAt": "2026-11-27T15:13:46.721005+00:00"
+    },
+    {
+      "file": "smeta_4.jpg",
+      "source": "https://www.arsopi.pt/fotos/editor2/smeta_4.jpg",
+      "bytes": 51357,
+      "width": 566,
+      "height": 800,
+      "sha256": "7f5309631ef79040bed09df236e3826c6531650ed872ff1ff589670deb3badb5",
+      "downloadedAt": "2026-11-27T15:13:45.387781+00:00"
+    }
+  ]
+}
